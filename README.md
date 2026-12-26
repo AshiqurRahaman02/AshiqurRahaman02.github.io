@@ -26,7 +26,7 @@ Hello! My name is Ashiqur Rahaman and I am a Full Stack Node Developer, passiona
 
 - 👯 I’m looking to collaborate on **[LinkedIn](https://www.linkedin.com/in/ashiqur-rahaman-76b010255/)**
 
-- 📫 Reach me on **ashiqur999999@gmail.com**
+- 📫 Reach me on **ashiqur.techie@gmail.com**
 
 - 💬 Ask me about anything, I am happy to help
 
